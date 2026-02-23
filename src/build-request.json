@@ -1,0 +1,306 @@
+{
+  "kind": "build_request",
+  "title": "Create Axionix Esports professional website",
+  "projectName": "Axionix Esports",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Implement Home page with hero section displaying 'Axionix Esports' title, 'Dominating the Digital Arena' tagline, gaming-style background image, 'Join Us' and 'Contact Us' call-to-action buttons, and highlights section showing Achievements and Team Stats",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Hero section with big bold title: \"Axionix Esports\"",
+          "Tagline: \"Dominating the Digital Arena\"",
+          "Background gaming style image",
+          "Call-to-action buttons: Join Us / Contact Us",
+          "Highlights section showing Achievements and Team Stats"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Hero section displays 'Axionix Esports' as main title",
+        "Tagline 'Dominating the Digital Arena' is visible",
+        "Gaming-style background image is displayed",
+        "Two CTA buttons ('Join Us', 'Contact Us') are functional",
+        "Highlights section shows Achievements and Team Stats"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Implement About Us page with organization introduction, Mission & Vision statements, Founded year display, and Founder message section",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Organization introduction",
+          "Mission & Vision",
+          "Founded year",
+          "Founder message section"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Page displays organization introduction text",
+        "Mission and Vision statements are clearly presented",
+        "Founded year is displayed",
+        "Founder message section is visible and readable"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Implement Our Players page with grid layout displaying player cards, each containing player photo, name, role (IGL, Sniper, Support, etc.), short bio, achievements, and hover animation effects",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Grid layout player cards",
+          "Player photo",
+          "Name",
+          "Role (IGL, Sniper, Support, etc.)",
+          "Short bio",
+          "Achievements",
+          "Hover animation effect on cards"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Players are displayed in a responsive grid layout",
+        "Each card shows player photo, name, role, bio, and achievements",
+        "Cards have hover animation effects",
+        "Grid adapts to mobile and desktop viewports"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Implement Achievements page with tournament wins section, trophy gallery, and year-wise achievements list",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Tournament wins section",
+          "Trophy gallery",
+          "Year-wise achievements list"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Tournament wins are displayed in a dedicated section",
+        "Trophy gallery shows trophy images or icons",
+        "Achievements are organized by year in list format"
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Implement Records page displaying highest tournament winnings, best performance stats, match win rate percentage, and table format stats section",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Highest tournament winnings",
+          "Best performance stats",
+          "Match win rate percentage",
+          "Table format stats section"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Highest tournament winnings are prominently displayed",
+        "Best performance stats are visible",
+        "Match win rate percentage is shown",
+        "Stats are presented in table format"
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Implement Gallery page with team photos, tournament photos, and gaming event highlights",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Team photos",
+          "Tournament photos",
+          "Gaming event highlights"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Gallery displays team photos",
+        "Tournament photos are included",
+        "Gaming event highlights are showcased",
+        "Images are organized in a visually appealing layout"
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Implement Contact page with contact form (Name, Email, Message fields), email and phone number display section, and social media icons for Instagram, YouTube, and Discord",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Contact form (Name, Email, Message)",
+          "Email and Phone number section",
+          "Social media icons (Instagram, YouTube, Discord)"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Contact form includes Name, Email, and Message input fields",
+        "Form submission is functional",
+        "Email and phone number are displayed",
+        "Social media icons for Instagram, YouTube, and Discord are visible and linked"
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "text": "Implement sticky navigation bar that remains fixed at the top during scrolling, enabling navigation between Home, About Us, Our Players, Achievements, Records, Gallery, and Contact pages",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Sticky navigation bar"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Navigation bar stays fixed at top when scrolling",
+        "All page links are functional",
+        "Navigation is accessible on mobile and desktop"
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "text": "Implement smooth scroll animations throughout the website",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Smooth scroll animation"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Page scrolling is smooth and animated",
+        "Animations enhance user experience without causing performance issues"
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "text": "Implement footer displaying '© 2026 Axionix Esports. All Rights Reserved.' on all pages",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Footer with copyright: © 2026 Axionix Esports. All Rights Reserved."
+        ]
+      },
+      "acceptanceCriteria": [
+        "Footer displays copyright text correctly",
+        "Footer is visible on all pages",
+        "Footer is responsive on mobile and desktop"
+      ]
+    },
+    {
+      "id": "REQ-11",
+      "text": "Apply dark theme with black background and neon blue accent colors consistently across all pages and components, with futuristic gaming aesthetic featuring glowing buttons and clean layouts",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Dark theme (black + neon blue accent)",
+          "futuristic gaming look",
+          "glowing buttons",
+          "clean layout"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Dark theme with black background is applied site-wide",
+        "Neon blue accent color is used consistently",
+        "Buttons have glowing effect",
+        "Layout is clean and organized with futuristic gaming aesthetic"
+      ]
+    },
+    {
+      "id": "REQ-12",
+      "text": "Ensure all pages and components are fully responsive for mobile and desktop viewports",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "mobile responsive",
+          "Fully responsive for mobile and desktop"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Website displays correctly on mobile devices",
+        "Website displays correctly on desktop screens",
+        "Layout adapts appropriately to different screen sizes",
+        "All interactive elements are usable on touch devices"
+      ]
+    },
+    {
+      "id": "REQ-13",
+      "text": "Render generated images as static assets in frontend/public/assets/generated for gaming-style backgrounds, player photos, trophy images, team photos, tournament photos, and gaming event highlights",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Generated images are stored in frontend/public/assets/generated",
+        "Images are referenced correctly in components",
+        "All image assets load properly"
+      ]
+    }
+  ],
+  "constraints": [
+    "Use React with TypeScript for frontend",
+    "Use Tailwind CSS for styling",
+    "Use Motoko for backend (single-actor architecture)",
+    "Do not modify immutable frontend paths: frontend/src/hooks/useInternetIdentity.ts, frontend/src/hooks/useInternetIdentity.tsx, frontend/src/hooks/useActor.ts, frontend/src/main.tsx, frontend/src/components/ui"
+  ],
+  "nonGoals": [
+    "Real-time chat or WebSocket features",
+    "User authentication beyond Internet Identity",
+    "Third-party social media API integrations",
+    "Video streaming capabilities",
+    "E-commerce or payment processing"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Futuristic gaming-style hero background with dark space theme, neon blue grid patterns, and digital effects (hero-bg.dim_1920x1080.png)",
+      "Professional esports player headshot photo with dramatic lighting against dark background (player-1.dim_400x400.png)",
+      "Professional esports player headshot photo with dramatic lighting against dark background (player-2.dim_400x400.png)",
+      "Professional esports player headshot photo with dramatic lighting against dark background (player-3.dim_400x400.png)",
+      "Professional esports player headshot photo with dramatic lighting against dark background (player-4.dim_400x400.png)",
+      "Professional esports player headshot photo with dramatic lighting against dark background (player-5.dim_400x400.png)",
+      "Professional esports player headshot photo with dramatic lighting against dark background (player-6.dim_400x400.png)",
+      "Golden championship trophy with futuristic design and glowing neon blue accents (trophy-1.dim_300x400.png)",
+      "Silver tournament trophy with modern design and blue lighting effects (trophy-2.dim_300x400.png)",
+      "Bronze achievement trophy with sleek futuristic style (trophy-3.dim_300x400.png)",
+      "Esports team photo with 6 players in matching jerseys, professional gaming setup background (team-photo-1.dim_1200x800.png)",
+      "Esports team celebrating tournament victory on stage with trophy and confetti (team-photo-2.dim_1200x800.png)",
+      "Tournament venue photo showing competitive gaming setup with multiple screens and audience (tournament-photo-1.dim_1200x800.png)",
+      "Gaming event highlight showing intense match moment with player focus and dramatic lighting (event-photo-1.dim_1200x800.png)",
+      "Esports arena crowd photo with dramatic stage lighting and large screens (event-photo-2.dim_1200x800.png)"
+    ],
+    "edits": []
+  }
+}

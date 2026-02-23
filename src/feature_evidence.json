@@ -1,0 +1,259 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-implement-home-page-with-hero-section-displaying-axionix-esports-title-dominating-the-digital-arena-tagline-gaming-style-background-image-join-us-and-contact-us-call-to-action-buttons-and-highlights-section-showing-achievements-and-team-stats",
+      "featureTitle": "Implement Home page with hero section displaying 'Axionix Esports' title, 'Dominating the Digital Arena' tagline, gaming-style background image, 'Join Us' and 'Contact Us' call-to-action buttons, and highlights section showing Achievements and Team Stats",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/pages/Home.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-about-us-page-with-organization-introduction-mission-vision-statements-founded-year-display-and-founder-message-section",
+      "featureTitle": "Implement About Us page with organization introduction, Mission & Vision statements, Founded year display, and Founder message section",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/pages/About.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-our-players-page-with-grid-layout-displaying-player-cards-each-containing-player-photo-name-role-igl-sniper-support-etc-short-bio-achievements-and-hover-animation-effects",
+      "featureTitle": "Implement Our Players page with grid layout displaying player cards, each containing player photo, name, role (IGL, Sniper, Support, etc.), short bio, achievements, and hover animation effects",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/PlayerCard.tsx",
+        "frontend/src/pages/Players.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-achievements-page-with-tournament-wins-section-trophy-gallery-and-year-wise-achievements-list",
+      "featureTitle": "Implement Achievements page with tournament wins section, trophy gallery, and year-wise achievements list",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/pages/Achievements.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-records-page-displaying-highest-tournament-winnings-best-performance-stats-match-win-rate-percentage-and-table-format-stats-section",
+      "featureTitle": "Implement Records page displaying highest tournament winnings, best performance stats, match win rate percentage, and table format stats section",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/pages/Records.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-gallery-page-with-team-photos-tournament-photos-and-gaming-event-highlights",
+      "featureTitle": "Implement Gallery page with team photos, tournament photos, and gaming event highlights",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/pages/Gallery.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-contact-page-with-contact-form-name-email-message-fields-email-and-phone-number-display-section-and-social-media-icons-for-instagram-youtube-and-discord",
+      "featureTitle": "Implement Contact page with contact form (Name, Email, Message fields), email and phone number display section, and social media icons for Instagram, YouTube, and Discord",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/pages/Contact.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-7"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-sticky-navigation-bar-that-remains-fixed-at-the-top-during-scrolling-enabling-navigation-between-home-about-us-our-players-achievements-records-gallery-and-contact-pages",
+      "featureTitle": "Implement sticky navigation bar that remains fixed at the top during scrolling, enabling navigation between Home, About Us, Our Players, Achievements, Records, Gallery, and Contact pages",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/Layout.tsx",
+        "frontend/src/components/Navigation.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-8"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-smooth-scroll-animations-throughout-the-website",
+      "featureTitle": "Implement smooth scroll animations throughout the website",
+      "files": [
+        "frontend/src/hooks/useScrollAnimation.ts",
+        "frontend/src/index.css"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-9"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-footer-displaying-2026-axionix-esports-all-rights-reserved-on-all-pages",
+      "featureTitle": "Implement footer displaying '© 2026 Axionix Esports. All Rights Reserved.' on all pages",
+      "files": [
+        "frontend/src/components/Footer.tsx",
+        "frontend/src/components/Layout.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-10"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-apply-dark-theme-with-black-background-and-neon-blue-accent-colors-consistently-across-all-pages-and-components-with-futuristic-gaming-aesthetic-featuring-glowing-buttons-and-clean-layouts",
+      "featureTitle": "Apply dark theme with black background and neon blue accent colors consistently across all pages and components, with futuristic gaming aesthetic featuring glowing buttons and clean layouts",
+      "files": [
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-11"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-ensure-all-pages-and-components-are-fully-responsive-for-mobile-and-desktop-viewports",
+      "featureTitle": "Ensure all pages and components are fully responsive for mobile and desktop viewports",
+      "files": [
+        "frontend/src/components/Navigation.tsx",
+        "frontend/src/index.css",
+        "frontend/src/pages/Gallery.tsx",
+        "frontend/src/pages/Home.tsx",
+        "frontend/src/pages/Players.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-12"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-render-generated-images-as-static-assets-in-frontend-public-assets-generated-for-gaming-style-backgrounds-player-photos-trophy-images-team-photos-tournament-photos-and-gaming-event-highlights",
+      "featureTitle": "Render generated images as static assets in frontend/public/assets/generated for gaming-style backgrounds, player photos, trophy images, team photos, tournament photos, and gaming event highlights",
+      "files": [
+        "frontend/src/pages/Achievements.tsx",
+        "frontend/src/pages/Gallery.tsx",
+        "frontend/src/pages/Home.tsx",
+        "frontend/src/pages/Players.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-13"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

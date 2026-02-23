@@ -1,0 +1,328 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Axionix Esports Professional Website - Frontend Implementation",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Implement Home page with hero section, gaming-style background, CTA buttons, and highlights",
+      "acceptanceCriteria": [
+        "Hero section displays 'Axionix Esports' as main title",
+        "Tagline 'Dominating the Digital Arena' is visible",
+        "Gaming-style background image is displayed",
+        "Two CTA buttons ('Join Us', 'Contact Us') are functional",
+        "Highlights section shows Achievements and Team Stats"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/Home.tsx",
+          "operation": "create",
+          "description": "Create Home page component with hero section displaying 'Axionix Esports' title, 'Dominating the Digital Arena' tagline, two CTA buttons ('Join Us' linking to Contact page, 'Contact Us' linking to Contact page), and highlights section with Achievements and Team Stats cards. Use the generated background image frontend/public/assets/generated/hero-bg.dim_1920x1080.png as hero background."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add route for Home page at '/' path and ensure it's the default landing page"
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Implement About Us page with organization intro, Mission & Vision, founded year, and founder message",
+      "acceptanceCriteria": [
+        "Page displays organization introduction text",
+        "Mission and Vision statements are clearly presented",
+        "Founded year is displayed",
+        "Founder message section is visible and readable"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/About.tsx",
+          "operation": "create",
+          "description": "Create About Us page component with sections for organization introduction, Mission & Vision statements displayed in separate cards, founded year (2026) prominently shown, and founder message section with styled text block"
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add route for About page at '/about' path"
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Implement Our Players page with grid layout showing player cards with photos, roles, bios, achievements, and hover animations",
+      "acceptanceCriteria": [
+        "Players are displayed in a responsive grid layout",
+        "Each card shows player photo, name, role, bio, and achievements",
+        "Cards have hover animation effects",
+        "Grid adapts to mobile and desktop viewports"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/Players.tsx",
+          "operation": "create",
+          "description": "Create Our Players page with responsive grid layout (3 columns desktop, 1-2 columns mobile) displaying 6 player cards. Use generated player images: frontend/public/assets/generated/player-1.dim_400x400.png through frontend/public/assets/generated/player-6.dim_400x400.png. Each card shows player photo, name, role (IGL, Sniper, Support, Entry Fragger, AWPer, Rifler), short bio, and achievements list with hover scale and glow animation effects"
+        },
+        {
+          "path": "frontend/src/components/PlayerCard.tsx",
+          "operation": "create",
+          "description": "Create reusable PlayerCard component accepting props for photo, name, role, bio, and achievements array. Implement hover animation with scale transform and neon blue glow effect using Tailwind transitions"
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add route for Players page at '/players' path"
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Implement Achievements page with tournament wins, trophy gallery, and year-wise achievements list",
+      "acceptanceCriteria": [
+        "Tournament wins are displayed in a dedicated section",
+        "Trophy gallery shows trophy images or icons",
+        "Achievements are organized by year in list format"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/Achievements.tsx",
+          "operation": "create",
+          "description": "Create Achievements page with three sections: tournament wins section listing major victories, trophy gallery displaying generated trophy images frontend/public/assets/generated/trophy-1.dim_300x400.png, frontend/public/assets/generated/trophy-2.dim_300x400.png, frontend/public/assets/generated/trophy-3.dim_300x400.png in a grid, and year-wise achievements list organized by year (2024-2026) with tournament names, placements, and prize amounts"
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add route for Achievements page at '/achievements' path"
+        }
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "summary": "Implement Records page displaying tournament winnings, performance stats, win rate, and stats table",
+      "acceptanceCriteria": [
+        "Highest tournament winnings are prominently displayed",
+        "Best performance stats are visible",
+        "Match win rate percentage is shown",
+        "Stats are presented in table format"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/Records.tsx",
+          "operation": "create",
+          "description": "Create Records page with sections for highest tournament winnings (prominent stat card), best performance stats (K/D ratio, accuracy, headshot %), match win rate percentage (large percentage display with progress indicator), and detailed stats table showing player-wise or match-wise statistics in tabular format with sorting capability"
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add route for Records page at '/records' path"
+        }
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "summary": "Implement Gallery page with team photos, tournament photos, and gaming event highlights",
+      "acceptanceCriteria": [
+        "Gallery displays team photos",
+        "Tournament photos are included",
+        "Gaming event highlights are showcased",
+        "Images are organized in a visually appealing layout"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/Gallery.tsx",
+          "operation": "create",
+          "description": "Create Gallery page with three categorized sections: team photos using frontend/public/assets/generated/team-photo-1.dim_1200x800.png and frontend/public/assets/generated/team-photo-2.dim_1200x800.png, tournament photos using frontend/public/assets/generated/tournament-photo-1.dim_1200x800.png, and gaming event highlights using frontend/public/assets/generated/event-photo-1.dim_1200x800.png and frontend/public/assets/generated/event-photo-2.dim_1200x800.png. Use responsive masonry or grid layout with hover zoom effects"
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add route for Gallery page at '/gallery' path"
+        }
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "summary": "Implement Contact page with form, contact details, and social media icons",
+      "acceptanceCriteria": [
+        "Contact form includes Name, Email, and Message input fields",
+        "Form submission is functional",
+        "Email and phone number are displayed",
+        "Social media icons for Instagram, YouTube, and Discord are visible and linked"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/Contact.tsx",
+          "operation": "create",
+          "description": "Create Contact page with contact form containing Name, Email, and Message fields with validation. Implement form submission that calls backend addContact method from backend interface. Display contact details section showing email and phone number. Include social media icons section with Instagram, YouTube, and Discord icons linking to respective platforms"
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add route for Contact page at '/contact' path"
+        }
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "summary": "Implement sticky navigation bar with links to all pages",
+      "acceptanceCriteria": [
+        "Navigation bar stays fixed at top when scrolling",
+        "All page links are functional",
+        "Navigation is accessible on mobile and desktop"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Navigation.tsx",
+          "operation": "create",
+          "description": "Create sticky Navigation component with fixed positioning at top of viewport. Include navigation links for Home, About Us, Our Players, Achievements, Records, Gallery, and Contact pages. Implement responsive mobile menu with hamburger icon. Use Tailwind sticky positioning and ensure navigation remains visible during scroll with backdrop blur effect"
+        },
+        {
+          "path": "frontend/src/components/Layout.tsx",
+          "operation": "create",
+          "description": "Create Layout component wrapper that includes Navigation component at top and renders children content below. This ensures navigation appears on all pages"
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wrap all routes with Layout component to ensure Navigation appears on every page"
+        }
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "summary": "Implement smooth scroll animations throughout the website",
+      "acceptanceCriteria": [
+        "Page scrolling is smooth and animated",
+        "Animations enhance user experience without causing performance issues"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Add smooth scroll behavior to html element using 'scroll-behavior: smooth' CSS property. Add fade-in and slide-up animation keyframes for content sections. Include scroll-triggered animation utilities using Tailwind custom animations"
+        },
+        {
+          "path": "frontend/src/hooks/useScrollAnimation.ts",
+          "operation": "create",
+          "description": "Create custom hook for detecting elements entering viewport and triggering animations. Use Intersection Observer API to apply animation classes when elements become visible during scrolling"
+        }
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "summary": "Implement footer with copyright text on all pages",
+      "acceptanceCriteria": [
+        "Footer displays copyright text correctly",
+        "Footer is visible on all pages",
+        "Footer is responsive on mobile and desktop"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Footer.tsx",
+          "operation": "create",
+          "description": "Create Footer component displaying '© 2026 Axionix Esports. All Rights Reserved.' centered text with dark background and neon blue accent border. Make footer responsive for mobile and desktop viewports"
+        },
+        {
+          "path": "frontend/src/components/Layout.tsx",
+          "operation": "modify",
+          "description": "Add Footer component at the bottom of Layout wrapper to ensure it appears on all pages"
+        }
+      ]
+    },
+    {
+      "id": "REQ-11",
+      "summary": "Apply dark theme with black background, neon blue accents, and futuristic gaming aesthetic",
+      "acceptanceCriteria": [
+        "Dark theme with black background is applied site-wide",
+        "Neon blue accent color is used consistently",
+        "Buttons have glowing effect",
+        "Layout is clean and organized with futuristic gaming aesthetic"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Define dark theme color scheme with black (#000000, #0a0a0a) backgrounds and neon blue (#00d9ff, #0099ff) accent colors as CSS custom properties. Add global styles for body with dark background. Define button glow effect using box-shadow with neon blue color. Add cyberpunk/futuristic border styles with glowing animations"
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Extend Tailwind theme with custom colors for neon blue accents (primary: #00d9ff, secondary: #0099ff), dark backgrounds (bg-primary: #000000, bg-secondary: #0a0a0a). Add custom utilities for glow effects, neon borders, and futuristic gaming aesthetics. Configure box-shadow presets for glowing buttons"
+        },
+        {
+          "path": "frontend/src/components/Button.tsx",
+          "operation": "create",
+          "description": "Create custom Button component with glowing effect using neon blue box-shadow, hover state with increased glow intensity, and transition animations. Support primary and secondary variants matching futuristic gaming aesthetic"
+        }
+      ]
+    },
+    {
+      "id": "REQ-12",
+      "summary": "Ensure full responsiveness for mobile and desktop viewports",
+      "acceptanceCriteria": [
+        "Website displays correctly on mobile devices",
+        "Website displays correctly on desktop screens",
+        "Layout adapts appropriately to different screen sizes",
+        "All interactive elements are usable on touch devices"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Add responsive utility classes and media query breakpoints. Ensure base font sizes, spacing, and touch target sizes meet mobile usability standards (minimum 44px touch targets)"
+        },
+        {
+          "path": "frontend/src/pages/Home.tsx",
+          "operation": "modify",
+          "description": "Add responsive Tailwind classes to hero section and highlights (stack vertically on mobile, horizontal on desktop). Use responsive text sizes (text-4xl md:text-6xl) and padding adjustments"
+        },
+        {
+          "path": "frontend/src/pages/Players.tsx",
+          "operation": "modify",
+          "description": "Ensure player grid uses responsive columns (grid-cols-1 sm:grid-cols-2 lg:grid-cols-3) and appropriate gap spacing for mobile and desktop"
+        },
+        {
+          "path": "frontend/src/pages/Gallery.tsx",
+          "operation": "modify",
+          "description": "Make gallery layout responsive with 1 column on mobile, 2 columns on tablet, and 3 columns on desktop. Ensure images scale properly and maintain aspect ratios"
+        },
+        {
+          "path": "frontend/src/components/Navigation.tsx",
+          "operation": "modify",
+          "description": "Implement mobile hamburger menu that collapses navigation links into a slide-out menu on small screens. Ensure touch-friendly tap targets for mobile navigation items"
+        }
+      ]
+    },
+    {
+      "id": "REQ-13",
+      "summary": "Wire generated images as static assets in frontend components",
+      "acceptanceCriteria": [
+        "Generated images are stored in frontend/public/assets/generated",
+        "Images are referenced correctly in components",
+        "All image assets load properly"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/Home.tsx",
+          "operation": "modify",
+          "description": "Reference hero background image frontend/public/assets/generated/hero-bg.dim_1920x1080.png as background image using bg-[url()] Tailwind utility or inline style with proper path resolution"
+        },
+        {
+          "path": "frontend/src/pages/Players.tsx",
+          "operation": "modify",
+          "description": "Reference player images frontend/public/assets/generated/player-1.dim_400x400.png through frontend/public/assets/generated/player-6.dim_400x400.png in player card data array with proper path resolution from public directory"
+        },
+        {
+          "path": "frontend/src/pages/Achievements.tsx",
+          "operation": "modify",
+          "description": "Reference trophy images frontend/public/assets/generated/trophy-1.dim_300x400.png, frontend/public/assets/generated/trophy-2.dim_300x400.png, frontend/public/assets/generated/trophy-3.dim_300x400.png in trophy gallery with proper path resolution"
+        },
+        {
+          "path": "frontend/src/pages/Gallery.tsx",
+          "operation": "modify",
+          "description": "Reference team photos frontend/public/assets/generated/team-photo-1.dim_1200x800.png and frontend/public/assets/generated/team-photo-2.dim_1200x800.png, tournament photo frontend/public/assets/generated/tournament-photo-1.dim_1200x800.png, and event photos frontend/public/assets/generated/event-photo-1.dim_1200x800.png and frontend/public/assets/generated/event-photo-2.dim_1200x800.png with proper path resolution"
+        }
+      ]
+    }
+  ]
+}

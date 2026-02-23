@@ -1,0 +1,22 @@
+{
+  "frontend/src/App.tsx": "Main application component with TanStack Router setup, defining all routes for Home, About, Players, Achievements, Records, Gallery, and Contact pages wrapped in Layout component.",
+  "frontend/src/components/Layout.tsx": "Layout wrapper component that includes Navigation header, main content area with Outlet for page rendering, and Footer component.",
+  "frontend/src/components/Navigation.tsx": "Sticky navigation bar with responsive mobile menu, displaying links to all pages with active state highlighting and neon blue glow effects.",
+  "frontend/src/components/Footer.tsx": "Footer component displaying copyright text, social media icons (Instagram, YouTube, Discord), and Caffeine.ai attribution with UTM tracking.",
+  "frontend/src/components/GlowButton.tsx": "Reusable button component with neon blue glow effects, supporting primary and secondary variants with hover animations.",
+  "frontend/src/components/PlayerCard.tsx": "Player card component displaying player photo, name, role, bio, and achievements with hover scale and glow animations.",
+  "frontend/src/pages/Home.tsx": "Home page with hero section featuring gaming background, title, tagline, CTA buttons, team statistics highlights, and achievements preview.",
+  "frontend/src/pages/About.tsx": "About Us page displaying organization introduction, mission and vision statements, founded year (2020), and founder message with scroll animations.",
+  "frontend/src/pages/Players.tsx": "Our Players page with responsive grid layout displaying 6 player cards with photos, roles, bios, and achievements.",
+  "frontend/src/pages/Achievements.tsx": "Achievements page showcasing tournament wins statistics, trophy gallery with 3 trophies, and year-wise achievements list (2024-2026).",
+  "frontend/src/pages/Records.tsx": "Records page displaying highest tournament winnings, performance statistics, 78% win rate with progress bar, and player statistics table.",
+  "frontend/src/pages/Gallery.tsx": "Gallery page with categorized sections for team photos, tournament photos, and gaming event highlights with hover zoom effects and modal view.",
+  "frontend/src/pages/Contact.tsx": "Contact page with form submission to backend, contact information display, social media links, and recruitment information.",
+  "frontend/src/hooks/useQueries.ts": "React Query hook for adding contact form submissions to backend using the actor.",
+  "frontend/src/hooks/useScrollAnimation.ts": "Custom hook using Intersection Observer API to trigger fade-in animations when elements enter viewport.",
+  "frontend/src/lib/utils.ts": "Utility function for merging Tailwind CSS classes using clsx and tailwind-merge.",
+  "frontend/src/index.css": "Global styles with OKLCH color system, neon blue theme variables, glow effects, smooth scroll behavior, and fade-in animations.",
+  "frontend/tailwind.config.js": "Tailwind configuration with custom neon-blue color, glow shadow utilities, and extended theme for futuristic gaming aesthetic.",
+  "frontend/src/config.ts": "Configuration loader for creating backend actor with environment-specific settings.",
+  "frontend/src/components.json": "Shadcn/ui components configuration file with path aliases and styling preferences."
+}
